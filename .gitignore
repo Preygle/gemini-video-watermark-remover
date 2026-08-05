@@ -1,0 +1,21 @@
+# Scratch frame dirs the pipeline creates next to the input video.
+# These hold thousands of PNGs and can run to tens of GB.
+.*_wmwork/
+
+# Test media
+input.mp4
+output.mp4
+*_nowm.mp4
+
+# GUI remembers its last settings here
+.gui_settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# The 19 MB removal binary belongs to the upstream project
+# (github.com/allenk/GeminiWatermarkTool). Kept out of the repo by default:
+# it bloats clones, and redistributing it is a licence question worth
+# checking first. Delete this line if you decide to ship it.
+GeminiWatermarkTool.exe
